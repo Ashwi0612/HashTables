@@ -1,8 +1,10 @@
 # HashTables
+---
 **Problems Implemented**
-1.Username Availability Checker
-2.Flash Sale Inventory Manager
-3.DNS Cache with TTL
+---
+*1.Username Availability Checker
+*2.Flash Sale Inventory Manager
+*3.DNS Cache with TTL
 4.Plagiarism Detection System
 5.Real-Time Analytics Dashboard
 6.Distributed Rate Limiter
